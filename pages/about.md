@@ -2,7 +2,7 @@
 layout: pages/default.pug
 slug: about
 title: About
-description: Who writes this blog.
+description: Who writes this blog, and how to reach us.
 ---
 
 ## Who writes here
